@@ -1,4 +1,4 @@
-# Hi, I'm Abul Bashar Mohammad Mahi 👋
+# Hi, I'm ABM Mahi 👋
 
 **Social Media Security & Recovery Expert | Writer & Visual Storyteller**
 Founder of [OrveXis Media](https://abmmahi.online) · Diploma student in Computer Science & Technology
