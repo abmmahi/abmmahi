@@ -31,7 +31,7 @@ Published on the Chrome Web Store.
 | Project | What it is | Links |
 |---|---|---|
 | **Portfolio** | My personal portfolio website | [abmmahi.online](https://abmmahi.online) |
-| **maheex-tech** | Personal tech website built with TypeScript | [Source](https://github.com/abmmahi/maheex-tech) |
+| **maheex-tech** | Personal tech website built with TypeScript | [Source](https://www.maheex.tech/) |
 | **web-game** | Collection of browser games | [Play online](https://abmmahi.github.io/web-game/) · [Source](https://github.com/abmmahi/web-game) |
 
 ## 🧑‍💻 Experience & Education
