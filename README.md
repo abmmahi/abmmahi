@@ -1,6 +1,7 @@
-# Hi, I'm ABM Mahi 👋
+# Hi, I'm ABM MAHI 👋
 
-**Social Media Security & Recovery Expert | Writer & Visual Storyteller**
+**Abul Bashar Mohammad Mahi** · Social Media Security & Recovery Expert | Writer & Visual Storyteller
+
 Founder of [OrveXis Media](https://abmmahi.online) · Diploma student in Computer Science & Technology
 
 I'm a tech enthusiast working at the intersection of technology and creativity. I help individuals, creators and e-commerce businesses protect their digital identity, and I build Chrome extensions, apps, websites and games on the side.
@@ -18,7 +19,9 @@ Published on the Chrome Web Store.
 |---|---|---|
 | **HoverRay by MaheeX** | Instant link preview & reader | [Chrome Web Store](https://chromewebstore.google.com/detail/hoverray-by-maheex-%E2%80%94-inst/cnbmicikknpgmncjedhpifdjommodghj) · [Source](https://github.com/abmmahi/HoverRay) |
 | **All-in-One PDF & Image Toolkit** | PDF and image tools in one extension | [Chrome Web Store](https://chromewebstore.google.com/detail/all-in-one-pdf-image-tool/nbigenlhenhkoipfnnpdnpdfcfjgfoif) |
-| **TabStash** | Minimalist tab manager. Zero-backend and privacy-first | [Chrome Web Store](https://chromewebstore.google.com/detail/tabstash-minimalist-tab-m/ckcekpajmkahkhofeafhlehhppeaanki) · [Source](https://github.com/abmmahi/TabStash) |
+| **TabStash** | Minimalist tab manager. Zero-backend and privacy-first | [Chrome Web Store](https://chromewebstore.google.com/detail/tabstash-minimalist-tab-m/ckcekpajmkahkhofeafhlehhppeaanki) |
+
+Want to build your own? Start with my [Chrome Extension Starter (Manifest V3)](https://github.com/abmmahi/chrome-extension-starter-mv3).
 
 ## 📱 Apps
 | App | Status |
@@ -31,8 +34,17 @@ Published on the Chrome Web Store.
 | Project | What it is | Links |
 |---|---|---|
 | **Portfolio** | My personal portfolio website | [abmmahi.online](https://abmmahi.online) |
-| **maheex-tech** | Personal tech website built with TypeScript | [Source](https://www.maheex.tech/) |
+| **maheex-tech** | Personal tech website built with TypeScript | [Visit website](https://www.maheex.tech/) |
 | **web-game** | Collection of browser games | [Play online](https://abmmahi.github.io/web-game/) · [Source](https://github.com/abmmahi/web-game) |
+
+## 📚 Free Resources
+| Resource | What it is |
+|---|---|
+| [Social Media Account Security Guide](https://github.com/abmmahi/social-media-account-security-guide) | Protect Facebook, Instagram, YouTube and X accounts |
+| [Account Recovery Checklist](https://github.com/abmmahi/account-recovery-checklist) | What to do when an account is hacked, using official channels only |
+| [Content Writing Templates](https://github.com/abmmahi/content-writing-templates) | Templates for blogs, captions, scripts and content calendars |
+| [Beginner Project Ideas](https://github.com/abmmahi/beginner-project-ideas) | 45 project ideas grouped by level and tech |
+| [Chrome Extension Starter (MV3)](https://github.com/abmmahi/chrome-extension-starter-mv3) | Minimal Manifest V3 template |
 
 ## 🧑‍💻 Experience & Education
 - **Founder & Owner**, OrveXis Media (Jun 2025 – Present): a digital-first creative agency for social media marketing and branding
