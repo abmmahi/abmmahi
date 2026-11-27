@@ -3,23 +3,36 @@
 **Social Media Security & Recovery Expert | Writer & Visual Storyteller**
 Founder of [OrveXis Media](https://abmmahi.online) · Diploma student in Computer Science & Technology
 
-I'm a tech enthusiast working at the intersection of technology and creativity. I help individuals, creators and e-commerce businesses protect their digital identity, and I build browser extensions, web apps and games on the side.
+I'm a tech enthusiast working at the intersection of technology and creativity. I help individuals, creators and e-commerce businesses protect their digital identity, and I build Chrome extensions, apps, websites and games on the side.
 
 ## 💼 What I do
 - 🛡️ Social media account security and recovery through official platform channels
 - ✍️ Content writing, blogging and visual storytelling
-- 🧩 Building Chrome extensions, websites, games and apps
+- 🧩 Building Chrome extensions, apps, websites and games
 - 📈 Social media management and brand strategy
 
-## 🚀 Projects
-| Project | What it is |
+## 🧩 Chrome Extensions
+Published on the Chrome Web Store.
+
+| Extension | What it does | Links |
+|---|---|---|
+| **HoverRay by MaheeX** | Instant link preview & reader | [Chrome Web Store](https://chromewebstore.google.com/detail/hoverray-by-maheex-%E2%80%94-inst/cnbmicikknpgmncjedhpifdjommodghj) · [Source](https://github.com/abmmahi/HoverRay) |
+| **All-in-One PDF & Image Toolkit** | PDF and image tools in one extension | [Chrome Web Store](https://chromewebstore.google.com/detail/all-in-one-pdf-image-tool/nbigenlhenhkoipfnnpdnpdfcfjgfoif) |
+| **TabStash** | Minimalist tab manager. Zero-backend and privacy-first | [Chrome Web Store](https://chromewebstore.google.com/detail/tabstash-minimalist-tab-m/ckcekpajmkahkhofeafhlehhppeaanki) · [Source](https://github.com/abmmahi/TabStash) |
+
+## 📱 Apps
+| App | Status |
 |---|---|
-| [TabStash](https://github.com/abmmahi/TabStash) | Zero-backend, privacy-first Chrome extension (published on the Chrome Web Store) |
-| [HoverRay](https://github.com/abmmahi/HoverRay) | Chrome extension (published on the Chrome Web Store) |
-| [maheex-tech](https://github.com/abmmahi/maheex-tech) | Website built with TypeScript |
-| [SyncLife](https://github.com/abmmahi/synclife-app) | App project |
-| [web-game](https://github.com/abmmahi/web-game) | Collection of browser games, playable online |
-| [Portfolio](https://abmmahi.online) | My personal website |
+| **SyncLife** | Built, [source on GitHub](https://github.com/abmmahi/synclife-app) |
+| **Bloom** | In development |
+| **ChithiBox** | In development |
+
+## 🌐 Websites & Games
+| Project | What it is | Links |
+|---|---|---|
+| **Portfolio** | My personal portfolio website | [abmmahi.online](https://abmmahi.online) |
+| **maheex-tech** | Personal tech website built with TypeScript | [Source](https://github.com/abmmahi/maheex-tech) |
+| **web-game** | Collection of browser games | [Play online](https://abmmahi.github.io/web-game/) · [Source](https://github.com/abmmahi/web-game) |
 
 ## 🧑‍💻 Experience & Education
 - **Founder & Owner**, OrveXis Media (Jun 2025 – Present): a digital-first creative agency for social media marketing and branding
@@ -27,13 +40,37 @@ I'm a tech enthusiast working at the intersection of technology and creativity. 
 - **Diploma in Computer Science & Technology**, Pabna Polytechnic Institute
 
 ## 🏆 Highlights
-- National High School Programming Contest 2026: **Regional Winner** (Higher Secondary)
-- Young SDG Fellow (Commonwealth Students' Association)
+- 🥇 **Regional Winner**, National High School Programming Contest 2026 (Higher Secondary), Bangladesh Computer Council
+- 🌍 **Young SDG Fellow**, Commonwealth Students' Association
+- 🎖️ Certificate of Appreciation as **Campus Engagement Officer**, Zero Olympiad Season 2
+- 💻 ICT Olympiad, DUET CSE Carnival 2026
+- 🩹 Basic & First Aid Training, Bangladesh Red Crescent Society
+- 🌱 Climate Change International Legal Regime, UNITAR
 
 ## 🛠️ Tech & Skills
-`TypeScript` · `HTML/CSS` · `JavaScript` · `C` · `Chrome Extensions` · `Account Security` · `Content Strategy` · `SEO` · `Video Editing`
+`TypeScript` · `JavaScript` · `HTML/CSS` · `C` · `Chrome Extensions` · `Account Security` · `Content Strategy` · `SEO` · `Video Editing`
 
-## 📫 Connect
-[Portfolio](https://abmmahi.online) · [LinkedIn](https://www.linkedin.com/in/abulbasharmohammadmahi) · [YouTube](https://www.youtube.com/@abulbasharmohammadmahi) · [Blog](https://abmmahi.wordpress.com) · [Fiverr](https://www.fiverr.com/abmmahee) · [Upwork](https://www.upwork.com/freelancers/~01312ea0751cc9ec6c)
+## 📊 My GitHub Activity
 
-📩 contact@abmmahi.online
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=abmmahi&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abmmahi&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abmmahi&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=abmmahi&theme=dark&hide_border=true" alt="GitHub Streak" />
+</p>
+
+## 🤝 Get Connected With Me
+
+<p align="center">
+  <a href="https://abmmahi.online"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/abulbasharmohammadmahi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:contact@abmmahi.online"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.upwork.com/freelancers/~01312ea0751cc9ec6c"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <a href="https://youtube.com/@abulbasharmohammadmahi"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
