@@ -79,10 +79,30 @@ Want to build your own? Start with my [Chrome Extension Starter (Manifest V3)](h
 
 ## 🤝 Get Connected With Me
 
+<h3 align="center">💼 Hire Me</h3>
 <p align="center">
-  <a href="https://abmmahi.online"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.upwork.com/freelancers/~01312ea0751cc9ec6c"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <a href="https://www.fiverr.com/abmmahee"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
+  <a href="https://www.freelancer.com/u/abmmahi"><img src="https://img.shields.io/badge/Freelancer-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white" alt="Freelancer" /></a>
   <a href="https://www.linkedin.com/in/abulbasharmohammadmahi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:contact@abmmahi.online"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.upwork.com/freelancers/~01312ea0751cc9ec6c"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+</p>
+
+<h3 align="center">🎨 Work & Community</h3>
+<p align="center">
+  <a href="https://www.behance.net/abmmahee"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
+  <a href="https://dribbble.com/abmmahee"><img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble" /></a>
+  <a href="https://stackoverflow.com/users/32466182/abm-mahi"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="https://gitlab.com/abmmahee"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
+  <a href="https://abmmahi.github.io/"><img src="https://img.shields.io/badge/Website-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+</p>
+
+<h3 align="center">🌐 Follow Me</h3>
+<p align="center">
   <a href="https://youtube.com/@abulbasharmohammadmahi"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.facebook.com/abmmahiOfficialPage"><img src="https://img.shields.io/badge/Facebook%20Page-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Page" /></a>
+  <a href="https://x.com/abmmahee"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.instagram.com/abulbasharmohammadmahi"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://substack.com/@abmmahee"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" /></a>
+  <a href="https://linktr.ee/abmmahi"><img src="https://img.shields.io/badge/All%20Links-43E55E?style=for-the-badge&logo=linktree&logoColor=black" alt="All Links" /></a>
 </p>
